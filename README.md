@@ -2,7 +2,7 @@
 
 An end-to-end machine learning project that predicts customer churn probability and helps retention teams take action using an interactive **Streamlit** web application.
 
-🔗 **Live Demo:** [Add your Streamlit Community Cloud URL here]
+🔗 **Live Demo:** (https://telco-churn-ml-predictor.streamlit.app/)
 
 ![App Screenshot](app_image.png)
 
